@@ -2,7 +2,7 @@
 
 A command-line tool that downloads YouTube Music playlists as MP3s (or FLAC, M4A, WAV, OPUS) with **full square album art**, **correct track numbers**, **metadata tags**, and **synced lyrics** — so your music library actually looks the way it's supposed to.
 
-Made by **Elizato Winston** — first year Software Engineering student at the University of Buea 🇨🇲
+Made by **Elizato Winston**  Software Engineering student at the University of Buea 🇨🇲
 
 ---
 
